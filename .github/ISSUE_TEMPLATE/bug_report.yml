@@ -1,0 +1,36 @@
+name: Bug report
+description: Something does not work or gives a wrong result
+labels: [bug]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: PUMA Analyzer version
+      description: Shown in the window title and on the Releases page
+      placeholder: "3.1.5"
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: Windows version
+      placeholder: "Windows 11 23H2"
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Which engine and settings you used (thickness range, model, substrate)
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected and actual result
+      description: Screenshots of the result plots help
+    validations:
+      required: true
+  - type: textarea
+    id: data
+    attributes:
+      label: Data file and log
+      description: Attach the transmission file if you can share it, and the log file if the app produced one.
