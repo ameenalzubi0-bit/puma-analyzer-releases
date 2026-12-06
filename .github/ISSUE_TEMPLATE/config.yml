@@ -1,1 +1,8 @@
 blank_issues_enabled: false
+contact_links:
+  - name: Question or how-to
+    url: https://github.com/ameenalzubi0-bit/puma-analyzer-releases/discussions/categories/q-a
+    about: Ask how to use PUMA or how a method works.
+  - name: Licence, key or private data
+    url: https://github.com/ameenalzubi0-bit/puma-analyzer-releases/blob/main/.github/SUPPORT.md
+    about: Contact the developer privately. Do not post keys or unpublished data in issues.
